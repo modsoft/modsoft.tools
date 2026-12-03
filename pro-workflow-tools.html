@@ -1,0 +1,74 @@
+---
+layout: default
+title: Pro Workflow Tools
+permalink: /pro-workflow-tools/
+description: Hotkey-focused level editor tools for environment artists coming from Maya, Blender, or Max.
+fab_url:
+---
+
+{% capture fab_button %}
+{% if page.fab_url != blank %}
+<a class="cta" href="{{ page.fab_url }}" target="_blank" rel="noopener">Get it on Fab</a>
+{% else %}
+<span class="cta">Get it on Fab</span>
+{% endif %}
+{% endcapture %}
+
+<img class="splash" src="{{ '/assets/pro-workflow-tools/splash.png' | relative_url }}" alt="ProWorkflowTools">
+
+<p class="pwt-lead">Hotkey-focused level editor tools for environment artists coming from Maya, Blender, or Max.</p>
+<p class="pwt-version">Version 0.1.1</p>
+{{ fab_button }}
+
+<section class="pwt-feature">
+  <img src="{{ '/media/pro-workflow-tools/Vid_BoxScale_01.webp' | relative_url }}" alt="Bounding Box Scale">
+  <h2>Bounding Box Scale</h2>
+  <p>Press B and scale by faces, edges, and corners.</p>
+</section>
+
+<section class="pwt-feature">
+  <img src="{{ '/media/pro-workflow-tools/Vid_Decal_01.webp' | relative_url }}" alt="Interactive Decal Placement">
+  <h2>Interactive Decal Placement</h2>
+  <p>Press J and stamp decals with a live preview. Middle-click one to edit it.</p>
+</section>
+
+<section class="pwt-feature">
+  <img src="{{ '/media/pro-workflow-tools/Vid_GridPaint_01.webp' | relative_url }}" alt="Actor Grid Paint">
+  <h2>Actor Grid Paint</h2>
+  <p>Drag to tile the selected mesh or decal on its own grid.</p>
+</section>
+
+<section class="pwt-feature">
+  <img src="{{ '/media/pro-workflow-tools/Vid_MaterialClipboard_01.webp' | relative_url }}" alt="Material Clipboard">
+  <h2>Material Clipboard</h2>
+  <p>Hold Tab to pick, apply, or clear a material.</p>
+</section>
+
+<section class="pwt-feature">
+  <img src="{{ '/media/pro-workflow-tools/Vid_SuperGroup_01.webp' | relative_url }}" alt="Super Groups">
+  <h2>Super Groups</h2>
+  <p>Step inside a locked group, edit, and step back out.</p>
+</section>
+
+<section class="pwt-feature">
+  <img src="{{ '/media/pro-workflow-tools/Vid_PerActorTransform.webp' | relative_url }}" alt="Per-Actor Origin Scale and Rotate">
+  <h2>Per-Actor Origin</h2>
+  <p>Hold Shift and scale or rotate each actor around its own pivot.</p>
+</section>
+
+<section class="pwt-also">
+  <h2>Also included</h2>
+  <ul>
+    <li><strong>DCC Standard Control Scheme.</strong> Marquee select, add, and subtract the way a DCC does.</li>
+    <li><strong>Duplicate with Last Transform.</strong> Shift+D repeats the last move, rotate, or scale.</li>
+    <li><strong>Duplicate in Place.</strong> Ctrl+D copies without a grid nudge.</li>
+    <li><strong>Show Last Hidden.</strong> Ctrl+Alt+H brings back the last batch you hid.</li>
+    <li><strong>Allow Re-selecting Actors.</strong> Shift+click a selected actor to make it the pivot.</li>
+  </ul>
+</section>
+
+<div class="pwt-end">
+  {{ fab_button }}
+  <a class="pwt-textlink" href="https://github.com/modsoft/pro-workflow-tools">Read the manual</a>
+  <a class="pwt-textlink" href="https://github.com/modsoft/pro-workflow-tools/issues">Report a bug</a>
+</div>
