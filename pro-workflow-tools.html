@@ -6,9 +6,10 @@ description: Hotkey-focused level editor tools for environment artists coming fr
 fab_url:
 ---
 
+{% assign fab = page.fab_url | default: "" | strip %}
 {% capture fab_button %}
-{% if page.fab_url != blank %}
-<a class="cta" href="{{ page.fab_url }}" target="_blank" rel="noopener">Get it on Fab</a>
+{% if fab != "" %}
+<a class="cta" href="{{ fab }}" target="_blank" rel="noopener">Get it on Fab</a>
 {% else %}
 <span class="cta">Get it on Fab</span>
 {% endif %}
