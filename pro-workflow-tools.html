@@ -2,7 +2,7 @@
 layout: default
 title: Pro Workflow Tools
 permalink: /pro-workflow-tools/
-description: An Unreal Engine toolkit featuring hotkey-focused level editor tools for environment artists.
+description: An Unreal Engine toolkit featuring various powerful hotkey-focused level editor tools for environment artists.
 fab_url:
 ---
 
@@ -16,56 +16,56 @@ fab_url:
 {% endcapture %}
 
 <img class="splash" src="{{ '/assets/pro-workflow-tools/splash.png' | relative_url }}" alt="ProWorkflowTools">
-<p class="pwt-platform">For Unreal Engine</p>
 
-<p class="pwt-lead">An Unreal Engine toolkit featuring hotkey-focused level editor tools for environment artists.</p>
+<p class="pwt-lead">An Unreal Engine toolkit featuring various powerful hotkey-focused level editor tools for environment artists.</p>
 <p class="pwt-version">Version 0.1.1</p>
 {{ fab_button }}
 
 <section class="pwt-feature">
   <img src="{{ '/media/pro-workflow-tools/Vid_BoxScale_01.webp' | relative_url }}" alt="Bounding Box Scale">
   <h2>Bounding Box Scale</h2>
-  <p>Press B and scale by faces, edges, and corners.</p>
+  <p>Toggle-able Scale Mode to scale by bounding box faces, edges, and corners, with hotkey modifiers.</p>
 </section>
 
 <section class="pwt-feature">
   <img src="{{ '/media/pro-workflow-tools/Vid_Decal_01.webp' | relative_url }}" alt="Interactive Decal Placement">
   <h2>Interactive Decal Placement</h2>
-  <p>Press J and stamp decals with a live preview. Middle-click one to edit it.</p>
-</section>
-
-<section class="pwt-feature">
-  <img src="{{ '/media/pro-workflow-tools/Vid_GridPaint_01.webp' | relative_url }}" alt="Actor Grid Paint">
-  <h2>Actor Grid Paint</h2>
-  <p>Drag to tile the selected mesh or decal on its own grid.</p>
+  <p>Intuitively drag, stamp, and edit decals in the scene with a scroll wheel style Collections browser.</p>
 </section>
 
 <section class="pwt-feature">
   <img src="{{ '/media/pro-workflow-tools/Vid_MaterialClipboard_01.webp' | relative_url }}" alt="Material Clipboard">
   <h2>Material Clipboard</h2>
-  <p>Hold Tab to pick, apply, or clear a material.</p>
+  <p>Hold Tab to pick, apply, or clear a material on all matching slots on your selection. Easily control Material Overrides on hundreds of actors with a single hotkey.</p>
+</section>
+
+<section class="pwt-feature">
+  <img src="{{ '/media/pro-workflow-tools/Vid_GridPaint_01.webp' | relative_url }}" alt="Actor Grid Paint">
+  <h2>Actor Grid Paint</h2>
+  <p>Easily drag to tile the selected mesh on its local grid.</p>
 </section>
 
 <section class="pwt-feature">
   <img src="{{ '/media/pro-workflow-tools/Vid_SuperGroup_01.webp' | relative_url }}" alt="Super Groups">
   <h2>Super Groups</h2>
-  <p>Step inside a locked group, edit, and step back out.</p>
+  <p>Enhance Unreal's Group with the same workflow as Level Instance Editing. Enter, Exit, and Isolate groups while editing. Also adds various quality of life features to groups like Use Last Selected Actor as Group Pivot.</p>
 </section>
 
 <section class="pwt-feature">
   <img src="{{ '/media/pro-workflow-tools/Vid_PerActorTransform.webp' | relative_url }}" alt="Per-Actor Origin Scale and Rotate">
   <h2>Per-Actor Origin</h2>
-  <p>Hold Shift and scale or rotate each actor around its own pivot.</p>
+  <p>Hold Shift while scaling or rotating to operate on each actor's individual origin pivot.</p>
 </section>
 
 <section class="pwt-also">
   <h2>Also included</h2>
   <ul>
-    <li><strong>DCC Standard Control Scheme.</strong> Marquee select, add, and subtract the way a DCC does.</li>
-    <li><strong>Duplicate with Last Transform.</strong> Shift+D repeats the last move, rotate, or scale.</li>
-    <li><strong>Duplicate in Place.</strong> Ctrl+D copies without a grid nudge.</li>
-    <li><strong>Show Last Hidden.</strong> Ctrl+Alt+H brings back the last batch you hid.</li>
-    <li><strong>Allow Re-selecting Actors.</strong> Shift+click a selected actor to make it the pivot.</li>
+    <li><strong>DCC Standard Control Scheme.</strong> A simple but powerful control scheme conversion for Unreal that brings DCC standard Marquee select, add, and subtract controls. (Highly recommended!)</li>
+    <li><strong>Duplicate with Last Transform.</strong> Shift+D repeats the last move, rotate, or scale operations on selected actors.</li>
+    <li><strong>Duplicate in Place.</strong> Option to remove Unreal's default grid nudge on Ctrl+D.</li>
+    <li><strong>Show Last Hidden.</strong> Hot-keyable operation to unhide last hidden batch of actors. Useful for Hide/Unhide workflows found in many DCCs.</li>
+    <li><strong>Allow Re-selecting Actors.</strong> Shift+click a selected actor to make it the new selection pivot. Pairs nicely with Super Groups and Duplicate with Last Transform.</li>
+    <li><strong>... and more!</strong> There are many more quality of life features and settings included in this toolkit... check the full documentation for more details!</li>
   </ul>
 </section>
 
