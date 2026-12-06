@@ -14,12 +14,21 @@ fab_url:
 <span class="cta">Get it on Fab</span>
 {% endif %}
 {% endcapture %}
+{% capture github_link %}
+<a class="pwt-github" href="https://github.com/modsoft/pro-workflow-tools" target="_blank" rel="noopener">
+  {% include icon.html name="github" %}
+  GitHub
+</a>
+{% endcapture %}
 
 <img class="splash" src="{{ '/assets/pro-workflow-tools/splash.png' | relative_url }}" alt="ProWorkflowTools">
 
 <p class="pwt-lead">An Unreal Engine toolkit featuring various powerful hotkey-focused level editor tools for environment artists.</p>
 <p class="pwt-version">Version 0.1.1</p>
-{{ fab_button }}
+<div class="pwt-actions">
+  {{ fab_button }}
+  {{ github_link }}
+</div>
 
 <section class="pwt-feature">
   <img src="{{ '/media/pro-workflow-tools/Vid_BoxScale_01.webp' | relative_url }}" alt="Bounding Box Scale">
@@ -71,6 +80,7 @@ fab_url:
 
 <div class="pwt-end">
   {{ fab_button }}
+  {{ github_link }}
   <a class="pwt-textlink" href="https://github.com/modsoft/pro-workflow-tools">Read the manual</a>
   <a class="pwt-textlink" href="https://github.com/modsoft/pro-workflow-tools/issues">Report a bug</a>
 </div>

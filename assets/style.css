@@ -7,6 +7,7 @@
   --accent-bright: hsla(0, 57%, 62%, 1);
   --accent-wash: hsla(0, 57%, 46%, 0.14);
   --column: 58rem;
+  --pwt-blue: #01a0e5;
 }
 
 html {
@@ -353,7 +354,6 @@ a:focus-visible {
 }
 
 .pwt-lead {
-  max-width: 36rem;
   margin: 0.85rem 0 0.45rem;
   font-size: 1.45rem;
   font-weight: 600;
@@ -388,6 +388,32 @@ span.cta {
   cursor: default;
 }
 
+.pwt-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.15rem 1.4rem;
+}
+
+.pwt-github {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pwt-github svg {
+  width: 20px;
+  height: 20px;
+  color: var(--pwt-blue);
+}
+
+.pwt-github:hover {
+  color: var(--pwt-blue);
+}
+
 .pwt-feature {
   margin-top: 3.25rem;
 }
@@ -401,6 +427,7 @@ span.cta {
 
 .pwt-feature h2 {
   margin: 0.85rem 0 0.3rem;
+  color: var(--pwt-blue);
   font-size: 1.35rem;
   font-weight: 600;
   letter-spacing: -0.02em;
@@ -427,8 +454,8 @@ span.cta {
 
 .pwt-also ul {
   margin: 0;
-  padding: 0;
-  list-style: none;
+  padding-left: 1.2rem;
+  list-style: disc;
 }
 
 .pwt-also li + li {
