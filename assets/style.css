@@ -441,6 +441,20 @@ span.cta {
   line-height: 1.55;
 }
 
+.pwt-feature kbd,
+.pwt-also kbd {
+  display: inline-block;
+  margin: 0 0.04em;
+  padding: 0.04em 0.38em 0.02em;
+  border: 1px solid #3f3a36;
+  background: #141312;
+  color: var(--text);
+  font-family: "PT Mono", ui-monospace, monospace;
+  font-size: 0.84em;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
 .pwt-also {
   margin-top: 3.25rem;
 }
