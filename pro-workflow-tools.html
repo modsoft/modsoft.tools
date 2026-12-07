@@ -2,7 +2,7 @@
 layout: default
 title: Pro Workflow Tools
 permalink: /pro-workflow-tools/
-description: An Unreal Engine toolkit featuring various powerful hotkey-focused level editor tools for environment artists.
+description: An Unreal Engine plugin featuring various powerful hotkey-focused level editor extensions for environment artists and world builders.
 fab_url:
 wide: true
 ---
@@ -35,7 +35,7 @@ wide: true
     <div>
       <p class="pwt-new">NEW</p>
       <h1 class="pwt-title"><span>Pro</span>WorkflowTools</h1>
-      <p class="pwt-lead">An Unreal Engine toolkit featuring various powerful hotkey-focused level editor tools for environment artists.</p>
+      <p class="pwt-lead">An Unreal Engine plugin featuring various powerful hotkey-focused level editor extensions for environment artists and world builders.</p>
       <p class="pwt-version">Version 0.1.1</p>
       <ul class="pwt-versions">
         <li>UE 5.6</li>
@@ -65,11 +65,18 @@ wide: true
       <h3>Interactive Decal Placement</h3>
       <p>Intuitively drag, stamp, and edit decals in the scene with a scroll wheel style Collections browser.</p>
       <ul class="pwt-keys">
-        <li><kbd>J</kbd> Place</li>
+        <li><kbd>J</kbd> Place. Click to stamp, drag to size</li>
+        <li><kbd>Alt</kbd> Center the preview, or invert the drag</li>
         <li><kbd>MMB</kbd> Edit a scene decal</li>
         <li><kbd>Scroll</kbd> Change decal</li>
+        <li><kbd>Tab</kbd>+<kbd>Scroll</kbd> Change category</li>
+        <li><kbd>Shift</kbd>/<kbd>Ctrl</kbd>+<kbd>Scroll</kbd> Size/Rotation</li>
+        <li><kbd>W</kbd>+<kbd>Scroll</kbd> Depth</li>
+        <li><kbd>T</kbd>+<kbd>Scroll</kbd> Alpha</li>
+        <li><kbd>S</kbd>+<kbd>Scroll</kbd> Sort</li>
         <li><kbd>X</kbd> <kbd>Z</kbd> Flip</li>
-        <li><kbd>C</kbd> Fit Surface</li>
+        <li><kbd>Space</kbd> Move the preview</li>
+        <li>...and more</li>
       </ul>
     </div>
     <div class="pwt-frame">
@@ -83,13 +90,13 @@ wide: true
     </div>
     <div class="pwt-copy">
       <h3>Bounding Box Scale</h3>
-      <p>Toggle-able Scale Mode to scale by bounding box faces, edges, and corners, with hotkey modifiers.</p>
+      <p>Toggle-able Scale Gizmo to scale by bounding box faces, edges, and corners, with hotkey modifiers.</p>
       <ul class="pwt-keys">
-        <li><kbd>B</kbd> Cage scale while the Scale widget is active</li>
-        <li><kbd>Alt</kbd> Both sides move, center stays put</li>
+        <li><kbd>B</kbd> Toggle bounding box scale gizmo</li>
+        <li><kbd>Alt</kbd> Scale from center</li>
         <li><kbd>V</kbd> Snap the handle to a vertex</li>
         <li><kbd>Ctrl</kbd> Uniform scale</li>
-        <li><kbd>Shift</kbd> Precision</li>
+        <li><kbd>Shift</kbd> Precision Tweak</li>
       </ul>
     </div>
   </article>
@@ -97,7 +104,12 @@ wide: true
   <article class="pwt-row">
     <div class="pwt-copy">
       <h3>Material Clipboard</h3>
-      <p>Hold <kbd>Tab</kbd> to pick, apply, or clear a material on all matching slots on your selection. Easily control Material Overrides on hundreds of actors with a single hotkey.</p>
+      <p>Hold <kbd>Tab</kbd> to pick, apply, or clear a material on all matching slots under the cursor on your selection. Easily control Material Overrides on hundreds of actors with a single hotkey.</p>
+      <ul class="pwt-keys">
+        <li><kbd>MMB</kbd> Pick Material</li>
+        <li><kbd>LMB</kbd> Apply Material</li>
+        <li><kbd>RMB</kbd> Clear Material</li>
+      </ul>
     </div>
     <div class="pwt-frame">
       <img src="{{ '/media/pro-workflow-tools/Vid_MaterialClipboard_01.webp' | relative_url }}" alt="Material Clipboard">
@@ -112,7 +124,11 @@ wide: true
       <h3>Actor Grid Paint</h3>
       <p>Easily drag to tile the selected mesh on its local grid.</p>
       <ul class="pwt-keys">
-        <li><kbd>T</kbd> Actor Grid Paint</li>
+        <li><kbd>T + LMB</kbd> Paint on Grid</li>
+        <li><kbd>Shift</kbd>+<kbd>LMB</kbd> Erase</li>
+        <li><kbd>Ctrl</kbd>+<kbd>LMB</kbd> Fill a line</li>
+        <li><kbd>B</kbd> Edit the bounds</li>
+        <li>...and more</li>
       </ul>
     </div>
   </article>
@@ -140,11 +156,23 @@ wide: true
     </div>
   </article>
 
+  <article class="pwt-row">
+    <div class="pwt-copy">
+      <h3>Duplicate with Last Transform</h3>
+      <p>Repeats the last move, rotate, or scale operations on selected actors.</p>
+      <ul class="pwt-keys">
+        <li><kbd>Shift</kbd>+<kbd>D</kbd> Duplicate with the last transform</li>
+      </ul>
+    </div>
+    <div class="pwt-frame">
+      <img src="{{ '/media/pro-workflow-tools/Vid_DuplicateLastTransform.webp' | relative_url }}" alt="Duplicate with Last Transform">
+    </div>
+  </article>
+
   <section class="pwt-also">
     <h2>Also included</h2>
     <ul>
       <li><strong>DCC Standard Control Scheme.</strong> A simple but powerful control scheme conversion for Unreal that brings DCC standard Marquee select, add, and subtract controls. (Highly recommended!)</li>
-      <li><strong>Duplicate with Last Transform.</strong> <kbd>Shift</kbd>+<kbd>D</kbd> repeats the last move, rotate, or scale operations on selected actors.</li>
       <li><strong>Duplicate in Place.</strong> Option to remove Unreal's default grid nudge on <kbd>Ctrl</kbd>+<kbd>D</kbd>.</li>
       <li><strong>Show Last Hidden.</strong> Hot-keyable operation to unhide last hidden batch of actors. Useful for Hide/Unhide workflows found in many DCCs.</li>
       <li><strong>Allow Re-selecting Actors.</strong> <kbd>Shift</kbd>+click a selected actor to make it the new selection pivot. Pairs nicely with Super Groups and Duplicate with Last Transform.</li>
@@ -156,7 +184,7 @@ wide: true
     {{ fab_button }}
     {{ github_link }}
     {{ discord_link }}
-    <a class="pwt-textlink" href="https://github.com/modsoft/pro-workflow-tools">Read the manual</a>
+    <a class="pwt-textlink" href="https://github.com/modsoft/pro-workflow-tools">Read the Docs</a>
     <a class="pwt-textlink" href="https://github.com/modsoft/pro-workflow-tools/issues">Report a bug</a>
   </div>
 </div>
